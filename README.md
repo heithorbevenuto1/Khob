@@ -1,15 +1,28 @@
-# Khob
+# KHOB
 Karnaugh, hexadecimal, octal, binario
-## Indice
-- Sobre o projeto
-- Funcionalidades
-- Caracteristicas tecnicas
-- Licença
+
+## Organização
+
+### View
+Estão localizado os arquivos que configuram as interfaces graficas
+
+### Controle
+
+Possui um unico arquivo main que controla a inicialização do programa, sendo por la a geração do executavel e a execução geral do programa em um editor
+
+### Modelo
+
+Pasta onde se localiza os arquivos de backend, onde configura as funções que são executadasno frontend
+
+### img-e-visuais
+
+Guarda os sprits e arquivos em markdown, arquivos não relacionados com código de programação, mas sim com estetica visual
 
 ## Sobre o projeto 
   - A aplicação tem como o objetivo auxiliar no desenvolvimento de circuitos digitais, evitando erros
 ## Funcionalidades
-  - possui identificação do karnaugh desejavel e organiza ele de forma correta
+  - possui identificação do karnaugh desejavel e organiza ele de forma correta segundo a saida
+  - Ordenar a tabela verdade segundo a saida 
   - Oferecer calculadora para conversão de bases
 
 ## Característica tecnicas
