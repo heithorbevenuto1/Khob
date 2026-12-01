@@ -218,3 +218,46 @@ Nos exemplos acima ambos são grupos de quatro elementos.<br>
 |**1**|**X**|
 
 Nesse caso o X auxiliaria em transformar o dois grupos de dois elementos cada em apenas um grupo com quatro elementos, reduzindo o numero de portas do circuito final
+
+Para transformar os grupos em equação vc deve considerar as regras, como podemos analisar, os grupos seguem um padrão de 2<sup>X</sup>. Exemplo:
+
+|Saida 1|||||
+|-|-|-|-|-|
+|AB|00|01|11|10|
+| |1|1|1|1|
+
+|Saida 1|||||
+|-|-|-|-|-|
+|AB|00|01|11|10|
+| |1|1|1|1|
+
+|Saida 1|||||
+|-|-|-|-|-|
+|AB|00|01|11|10|
+| |1|1|1|1|
+
+|Saida A`|||||
+|-|-|-|-|-|
+|AB|00|01|11|10|
+| |1|1|0|0|
+
+|Saida B`|||||
+|-|-|-|-|-|
+|AB|00|01|11|10|
+| |1|0|0|1|
+
+|Saida AB|||||
+|-|-|-|-|-|
+|AB|00|01|11|10|
+| |0|0|1|0|
+
+caso sobre 1 variavel, você pode reaproveitar outro grupo para criar um grupo maior
+
+|Saida A` + B|||||
+|-|-|-|-|-|
+|AB|00|01|11|10|
+| |1|1|1|0|
+
+Nesse caso são dois grupos menores que aproveitam a mesma casa para forma grupos maiores
+
+Como podemos ver, só foi analizado as casas onde a saída era 1 e agrupamos se guiando pela organização superior. É notorio também que a cada vez que reduzimos o tamnho do grupo, a equação se expande 
