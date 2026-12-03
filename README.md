@@ -1,29 +1,29 @@
 # KHOB
-Karnaugh, hexadecimal, octal, binario
+Ferramenta desktop para simplificação de mapas de Karnaugh e conversão entre bases numéricas.
 
 ## Organização
 
 ### View
-Estão localizado os arquivos que configuram as interfaces graficas
+Estão localizados os arquivos que configuram as interfaces gráficas 
 
 ### Controle
 
-Possui um unico arquivo main que controla a inicialização do programa, sendo por la a geração do executavel e a execução geral do programa em um editor
+Possui um único arquivo main que controla a inicialização do programa, sendo por la a geração do executavel e a execução geral do programa em um editor de código.
 
 ### Modelo
 
-Pasta onde se localiza os arquivos de backend, onde configura as funções que são executadasno frontend
+Pasta onde se localiza os arquivos de backend, onde configura as funções que são executadas no frontend
 
 ### img-e-visuais
 
-Guarda os sprits e arquivos em markdown, arquivos não relacionados com código de programação, mas sim com estetica visual
+Guarda os spryts e arquivos em markdown, arquivos não relacionados com código de programação, mas sim com estética visual e textos longos.
 
 ## Sobre o projeto 
   - A aplicação tem como o objetivo auxiliar no desenvolvimento de circuitos digitais, evitando erros
 ## Funcionalidades
   - possui identificação do karnaugh desejavel e organiza ele de forma correta segundo a saida
-  - Ordenar a tabela verdade segundo a saida 
-  - Oferecer calculadora para conversão de bases
+  - Ordena a tabela verdade segundo a saida 
+  - Oferece calculadora para conversão de bases
 
 ## Característica tecnicas
 
