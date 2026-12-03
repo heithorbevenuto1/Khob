@@ -46,7 +46,7 @@ O programa utiliza bibliotecas não nativas do python,sendo necessária a instal
 |Biblioteca|Instalação|
 |:-:|:-:|
 |Customtkinter|pip install customtkinter|
-|PIL|pip install pillow|
+|PILL|pip install pillow|
 
 # Clone 
 
