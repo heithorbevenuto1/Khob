@@ -1,5 +1,9 @@
 # KHOB
+
+## Sobre
 Ferramenta desktop para simplificação de mapas de Karnaugh e conversão entre bases numéricas.
+
+Seu nome vem de **K**arnaugh - **H**exadecimal - **O**ctal - **B**inário
 
 ## Organização
 
