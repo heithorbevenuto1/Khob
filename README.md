@@ -35,6 +35,17 @@ Guarda os spryts e arquivos em markdown, arquivos não relacionados com código 
 |Ambiente de desenvolvimento<br>IDE|VScode<br>git bash|
 |Controle de versão|Git<br>Github|
 
+## Requisitos
+
+O programa utiliza bibliotecas não nativas do python,sendo necessária a instalação delas para a execução do programa.
+
+|Biblioteca|Instalação|
+|:-:|:-:|
+|Customtkinter|pip install customtkinter|
+|PIL|pip install pillow|
+
+# Clone 
+
 
 
 ## Licença 
