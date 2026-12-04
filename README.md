@@ -52,6 +52,8 @@ O programa utiliza bibliotecas não nativas do python,sendo necessária a instal
 
 `gh repo clone heithorbevenuto1/Khob`
 
+`git clone https://github.com/heithorbevenuto1/Khob.git`
+
 ## Licença 
 AGPL-3.0
 
