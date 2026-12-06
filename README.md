@@ -37,7 +37,7 @@ Stores sprites and markdown files—files not related to programming code, but r
 |Backend language|Python 3.13|
 |Frontend language|Python with CustomTkInter|
 |Organization pattern|MVC|
-|Development environment<br>IDE|VScode<br>git bash|
+|Development environment<br>IDE|VScode<br>VSCodium|
 |Version control|Git<br>Github|
 
 ## Requirements
