@@ -36,7 +36,7 @@ Guarda os spryts e arquivos em markdown, arquivos não relacionados com código 
 |Linguagem Back|Python 3.13|
 |Linguagem front|Python com CustomTkInter|
 |Padrão de organzação|MVC|
-|Ambiente de desenvolvimento<br>IDE|VScode<br>git bash|
+|Ambiente de desenvolvimento<br>IDE|VScode<br> VSCodium|
 |Controle de versão|Git<br>Github|
 
 ## Requisitos
